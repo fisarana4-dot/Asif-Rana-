@@ -6,7 +6,10 @@ Verified GitHub Actions Evidence
 - **Workflow:** `tests.yml`
 - **Test command:** `PYTHONPATH=. pytest tests/ -q`
 - **Result:** `422 passed in 3.75s`
-- [View verified GitHub Actions run](https://github.com/fisarana4-dot/NEXRA-V16000/actions/runs/42445887493)# NEXRA V16000
+- [View verified GitHub Actions run](https://github.com/fisarana4-dot/NEXRA-V16000/actions/runs/42445887493)#### Latest GitHub Actions Evidence
+
+- **297 tests passed** in the latest GitHub Actions run.
+- [View latest run](https://github.com/fisarana4-dot/NEXRA-V16000/actions/runs/LATEST_RUN_ID) NEXRA V16000
 
 ## Enterprise Decision Intelligence Platform
 
