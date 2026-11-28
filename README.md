@@ -9,7 +9,7 @@ Verified GitHub Actions Evidence
 - [View verified GitHub Actions run](https://github.com/fisarana4-dot/NEXRA-V16000/actions/runs/42445887493)#### Latest GitHub Actions Evidence
 
 - **297 tests passed** in the latest GitHub Actions run.
-- [View latest run](https://github.com/fisarana4-dot/NEXRA-V16000/actions/runs/LATEST_RUN_ID) NEXRA V16000
+- [View latest[![NEXRA Tests](https://github.com/fisarana4-dot/NEXRA-V16000/actions/workflows/tests.yml/badge.svg)](https://github.com/fisarana4-dot/NEXRA-V16000/actions/workflows/tests.yml) run](https://github.com/fisarana4-dot/NEXRA-V16000/actions/runs/LATEST_RUN_ID) NEXRA V16000
 
 ## Enterprise Decision Intelligence Platform
 
